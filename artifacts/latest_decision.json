@@ -1,0 +1,11 @@
+{
+  "ticker": "AAPL",
+  "direction": "short",
+  "entry_price": 103.3,
+  "stop_loss": 105.37,
+  "take_profit": 99.17,
+  "confidence": 0.64,
+  "size": 500.0,
+  "rationale": "Momentum -3.50% and positive sentiment support a short bias.",
+  "risk_level": "medium"
+}

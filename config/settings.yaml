@@ -1,0 +1,8 @@
+api_keys: {}
+thresholds:
+  min_confidence: 0.5
+  max_position_size: 100000
+universe:
+  - AAPL
+  - MSFT
+  - NVDA

@@ -1,0 +1,12 @@
+__pycache__
+.venv
+venv
+.env
+.git
+.pytest_cache
+artifacts/
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/

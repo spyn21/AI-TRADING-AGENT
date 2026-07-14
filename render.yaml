@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: trading-research-agent
+    env: docker
+    dockerfilePath: Dockerfile
+    plan: free
